@@ -1,0 +1,27 @@
+.headerTitle {
+  font-size: 25px;
+}
+.mainWrapper {
+  padding: 50px;
+}
+.todoListWrapper {
+  display: grid;
+  gap: 15px;
+  grid-template-columns: repeat(4, 1fr);
+}
+.todoDialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  min-width: 200px;
+  min-height: 200px;
+
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  color: #000;
+}
